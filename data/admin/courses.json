@@ -1,0 +1,17 @@
+[
+  {
+    "id": "crs1790761957661",
+    "title": "CCNA Online Course — Complete Networking From Beginner to Job-Ready",
+    "category": "CCNA 200-301: Complete Networking Course",
+    "level": "Beginner",
+    "duration": "",
+    "mode": "Online",
+    "price": "",
+    "description": "Learn Networking from Scratch, Master Cisco Technologies, Build Real-World Labs, and Prepare for the CCNA Certification Exam.\n\nCourse Description\n\nMaster computer networking from the ground up with our comprehensive CCNA 200-301 course. This course is designed for beginners, students, IT professionals, and anyone looking to build a career in networking, system administration, cybersecurity, or DevOps.\n\nYou will learn networking fundamentals, IPv4/IPv6, subnetting, VLANs, switching, routing, wireless networking, network security, automation, APIs, and hands-on Cisco configuration.\n\nThe course combines theory + practical labs + troubleshooting + interview preparation, helping you understand not just what networking concepts are, but how they work in real environments.\n\nCourse Modules\nModule 1 — Network Fundamentals\nWhat is Computer Networking?\nLAN, WAN, MAN and WLAN\nOSI & TCP/IP Models\nNetwork Devices\nRouters and Switches\nFirewalls and IPS\nAccess Points and Controllers\nServers and Endpoints\nNetwork Topologies\nEthernet & Cabling\nTCP vs UDP\nMAC Addresses\nARP\nCollision and Duplex Issues\nVirtualization, Containers and VRFs\nModule 2 — IPv4 & IPv6\nIPv4 Addressing\nPublic vs Private IP\nSubnetting\nCIDR\nVLSM\nSubnet Calculation\nIPv6 Addressing\nIPv6 Address Types\nIPv6 Prefixes\nDHCP\nVerify IP Configuration\nModule 3 — Network Access\nEthernet Switching\nVLANs\nAccess Ports\nTrunk Ports\n802.1Q\nInter-VLAN Communication\nVoice VLAN\nSTP\nRapid PVST+\nRoot Bridge\nPort Roles & States\nPortFast\nBPDU Guard\nRoot Guard\nLoop Guard\nEtherChannel\nLACP\nWireless Networking\n\nCisco's current v1.1 objectives specifically include additional STP protection features such as root guard, loop guard, BPDU filter, and BPDU guard.\n\nModule 4 — IP Connectivity & Routing\nRouting Fundamentals\nRouting Tables\nConnected Routes\nStatic Routes\nDefault Routes\nIPv4 Routing\nIPv6 Routing\nAdministrative Distance\nOSPF\nSingle-Area OSPF\nFirst-Hop Redundancy Concepts\nRouting Troubleshooting\nModule 5 — IP Services\nDHCP\nDNS\nNAT\nNTP\nSNMP",
+    "topics": [
+      "CCNA 200-301: Complete Networking Course"
+    ],
+    "enrollUrl": "",
+    "active": true
+  }
+]
